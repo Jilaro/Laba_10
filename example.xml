@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<library>
+        
+    <book>
+                
+        <title>Война и мир</title>
+                
+        <author>Лев Толстой</author>
+                
+        <year>1869</year>
+            
+    </book>
+        
+
+    
+    <book>
+                
+        <title>Преступление и наказание</title>
+                
+        <author>Фёдор Достоевский</author>
+                
+        <year>1866</year>
+            
+    </book>
+    
+</library>
